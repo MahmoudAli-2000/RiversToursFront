@@ -41,9 +41,16 @@ export class HomeComponent extends ReloadableComponent implements OnDestroy, Aft
   AllPopularToursList: WritableSignal<ITour[]> = signal([]);
   PopularDestanion: WritableSignal<IDestnation[]> = signal([]);
   AllPopularHurghadaCat: WritableSignal<ICatTour[]> = signal([]);
+  readonly homeReviews = [
+    { quoteKey: 'HOME_REVIEW_QUOTE_1', contextKey: 'HOME_REVIEW_CONTEXT_1', image: 'assets/images/face1.png' },
+    { quoteKey: 'HOME_REVIEW_QUOTE_2', contextKey: 'HOME_REVIEW_CONTEXT_2', image: 'assets/images/face2.png' },
+    { quoteKey: 'HOME_REVIEW_QUOTE_3', contextKey: 'HOME_REVIEW_CONTEXT_3', image: 'assets/images/face3.png' }
+  ];
+  activeReviewIndex = 0;
 
   private observer?: IntersectionObserver;
   private swiperInitialized = false; // متغير لتتبع تهيئة الـ swiper
+  private reviewRotationTimer?: ReturnType<typeof setInterval>;
 
   @ViewChild('aboutSection', { static: false }) aboutSection?: ElementRef<HTMLElement>;
   @ViewChild('brandNameText', { static: false }) brandNameTextRef?: ElementRef<HTMLElement>;
@@ -58,6 +65,24 @@ export class HomeComponent extends ReloadableComponent implements OnDestroy, Aft
     this.LoadData();
     this.onReload(() => this.LoadData());
     this.LoadDataSeo();
+
+    if (this.isBrowser) {
+      this.reviewRotationTimer = setInterval(() => {
+        this.activeReviewIndex = (this.activeReviewIndex + 1) % this.homeReviews.length;
+        this.cdr.markForCheck();
+      }, 6000);
+    }
+  }
+
+  showReview(index: number): void {
+    this.activeReviewIndex = index;
+  }
+
+  override ngOnDestroy(): void {
+    if (this.reviewRotationTimer) {
+      clearInterval(this.reviewRotationTimer);
+    }
+    super.ngOnDestroy();
   }
 
   LoadDataSeo() {
