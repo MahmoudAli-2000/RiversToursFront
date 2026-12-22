@@ -44,7 +44,9 @@ export class HomeComponent extends ReloadableComponent implements OnDestroy, Aft
   readonly homeReviews = [
     { quoteKey: 'HOME_REVIEW_QUOTE_1', contextKey: 'HOME_REVIEW_CONTEXT_1', image: 'assets/images/face1.png' },
     { quoteKey: 'HOME_REVIEW_QUOTE_2', contextKey: 'HOME_REVIEW_CONTEXT_2', image: 'assets/images/face2.png' },
-    { quoteKey: 'HOME_REVIEW_QUOTE_3', contextKey: 'HOME_REVIEW_CONTEXT_3', image: 'assets/images/face3.png' }
+    { quoteKey: 'HOME_REVIEW_QUOTE_3', contextKey: 'HOME_REVIEW_CONTEXT_3', image: 'assets/images/face3.png' },
+    { quoteKey: 'HOME_REVIEW_QUOTE_4', contextKey: 'HOME_REVIEW_CONTEXT_4', image: 'assets/images/face4.png' },
+    { quoteKey: 'HOME_REVIEW_QUOTE_5', contextKey: 'HOME_REVIEW_CONTEXT_5', image: 'assets/images/face5.png' }
   ];
   activeReviewIndex = 0;
 
