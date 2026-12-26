@@ -33,8 +33,19 @@ export const EN = {
       CATEGORIES: 'Categories'
     },
     FOOTER: {
-      DESC: "Discover the wonders of Egypt with our curated tours and private excursions. Experience unforgettable Red Sea adventures, thrilling desert safaris, and immersive historical journeys through Cairo, Luxor, and beyond.",
-      QUICK_LINKS: 'Quick Links'
+      BRAND_TAGLINE: 'Your local gateway to Egypt',
+      DESC: 'Based in Hurghada, we connect you with Egypt through carefully selected tours, Red Sea adventures, desert safaris and private transfers led by trusted local guides.',
+      BASED_IN_HURGHADA: 'Based in Hurghada',
+      LOCAL_GUIDES: 'Trusted local guides',
+      TOURS_AND_TRANSFERS: 'Tours and private transfers',
+      LEARN_ABOUT_US: 'Learn more about us',
+      QUICK_LINKS: 'Quick Links',
+      EXPLORE_EGYPT: 'Explore Egypt',
+      ABOUT_US: 'About Us',
+      CONTACT_US: 'Contact Us',
+      LOCATION: 'Hurghada, Egypt',
+      WHATSAPP: 'Chat on WhatsApp',
+      COPYRIGHT: '© RiversTours. All rights reserved.'
     },
     SECTION: {
       DISCOVER_JOURNEY: 'Discover Your Next Journey',
@@ -186,6 +197,22 @@ export const EN = {
     },
     RESERVATION: {
       PROTECTED: 'Your reservation details are protected'
+    },
+    BOOKING: {
+      FULL_NAME: 'Full Name',
+      EMAIL_ADDRESS: 'Email Address',
+      COMMENTS: 'Any comments?',
+      HOTEL_NAME: 'Hotel Name',
+      ROOM_NUMBER: 'Room Number',
+      ADULTS: 'Adults (10+ Years):',
+      CHILDREN: 'Children (5-10 Years):',
+      DATE: 'Date',
+      FULL_NAME_REQUIRED: 'Full Name is required (min 3 chars).',
+      EMAIL_REQUIRED: 'Valid Email is required.',
+      COMMENTS_REQUIRED: 'Booking details are required.',
+      ADULTS_REQUIRED: 'Adults number is required.',
+      CHILDREN_REQUIRED: 'Children number is required.',
+      DATE_REQUIRED: 'Booking date is required.'
     },
     ABOUT: {
       TITLE: 'About Us',
@@ -339,6 +366,21 @@ export const EN = {
   TravelersSmilesFeature3: "High Customer Satisfaction",
   TravelersSmilesFeature4: "Trusted by Travelers Worldwide",
   TravelersSmilesButton: "Discover Our Services",
+  HOME_REVIEWS_TITLE: "Memories Worth Sharing",
+  HOME_REVIEWS_SUBTITLE: "A few highlights from Egypt",
+  HOME_REVIEWS_STARS: "5 out of 5 stars",
+  HOME_REVIEW_AVATAR_ALT: "Guest profile illustration",
+  HOME_REVIEW_SELECT: "Show review",
+  HOME_REVIEW_CONTEXT_1: "Luxor day trip",
+  HOME_REVIEW_CONTEXT_2: "Red Sea boat trip",
+  HOME_REVIEW_CONTEXT_3: "Airport transfer and desert safari",
+  HOME_REVIEW_QUOTE_1: "Our day in Luxor was so well organized, but never felt rushed. The guide brought the temples to life, and we had time to take it all in. It made a long day feel easy and genuinely special.",
+  HOME_REVIEW_QUOTE_2: "The boat trip was the relaxing day we hoped for. The crew were welcoming, the snorkeling stop was beautiful, and everything felt unhurried. We came back smiling and already talking about doing it again.",
+  HOME_REVIEW_QUOTE_3: "Communication was clear from the first message, and our driver was right on time. The safari was a fun change of pace, with a lovely sunset and no pressure to rush through the experience.",
+  HOME_REVIEW_CONTEXT_4: "Private transfer in Hurghada",
+  HOME_REVIEW_CONTEXT_5: "Cairo day trip",
+  HOME_REVIEW_QUOTE_4: "Our transfer was comfortable and on time, and the driver made it easy to coordinate our pickup. After a long travel day, that kind of smooth start made a real difference.",
+  HOME_REVIEW_QUOTE_5: "Seeing Cairo with a guide who knew the city made the day much easier. The main sights were impressive, and we appreciated having help with the timing and little details along the way.",
   ABOUTSTATSCLIENTS: "Happy Travelers Served",
   ABOUTSTATSTOURS: "Exciting Tours & Activities",
   ABOUTSTATSEXPERIENCE: "Years of Travel Experience",

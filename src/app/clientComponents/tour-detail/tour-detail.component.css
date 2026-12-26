@@ -2651,3 +2651,226 @@ swiper-slide img {
     font-size: 16px;
   }
 }
+
+.booking-card {
+  padding: 24px;
+  background: linear-gradient(155deg, #ffffff 0%, #f1f8fd 100%);
+  border: 1px solid rgba(1, 91, 163, 0.18);
+  box-shadow: 0 18px 48px rgba(1, 67, 117, 0.16);
+}
+
+.booking-header.lux-header {
+  padding: 24px 18px 20px;
+  border: 1px solid rgba(1, 91, 163, 0.16);
+  border-radius: 20px;
+  background: linear-gradient(145deg, #eaf4fb 0%, #ffffff 78%);
+  box-shadow: 0 8px 24px rgba(1, 91, 163, 0.1);
+}
+
+.booking-price.lux-price {
+  background: linear-gradient(110deg, #01477f, #0879b8, #015ba3);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.currency-button {
+  border-color: #015ba3;
+  color: #015ba3;
+}
+
+.currency-button.active,
+.currency-button:hover {
+  background: #015ba3;
+  color: #ffffff;
+}
+
+.booking-form {
+  padding: 22px 18px;
+  border: 1px solid rgba(1, 91, 163, 0.12);
+  border-radius: 20px;
+  background: rgba(232, 242, 251, 0.62);
+}
+
+.booking-form .form-label {
+  gap: 9px;
+  color: #123d60;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.booking-form .form-label i {
+  display: inline-grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  place-items: center;
+  border: 1px solid rgba(1, 91, 163, 0.12);
+  border-radius: 10px;
+  background: #e2f1fb;
+  color: #015ba3;
+  font-size: 14px;
+}
+
+.booking-form .form-control {
+  min-height: 48px;
+  border: 1px solid rgba(1, 91, 163, 0.2);
+  border-radius: 12px;
+  background: #ffffff;
+  color: #17364e;
+  box-shadow: 0 2px 6px rgba(1, 67, 117, 0.04);
+}
+
+.booking-form .form-control:focus {
+  border-color: #1684ca;
+  box-shadow: 0 0 0 4px rgba(22, 132, 202, 0.14);
+  transform: none;
+}
+
+.booking-form .form-control.is-valid {
+  border-color: #1684ca;
+  background-image: none;
+}
+
+.booking-form .form-control.is-invalid {
+  background-image: none;
+}
+
+.booking-form .two-cols {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-inline: 0;
+}
+
+.booking-form .two-cols > .form-group {
+  min-width: 0;
+  padding-inline: 0;
+}
+
+.btn-book-form {
+  width: 100%;
+  min-height: 56px;
+  height: auto;
+  gap: 12px;
+  margin-top: 6px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #01477f 0%, #015ba3 55%, #1684ca 100%);
+  box-shadow: 0 10px 24px rgba(1, 91, 163, 0.22);
+  font-size: 16px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.btn-book-form .text {
+  position: static;
+  display: inline-flex;
+  width: auto;
+  height: auto;
+  align-items: center;
+  justify-content: center;
+  transition: none;
+}
+
+.btn-book-form .button-icon {
+  display: inline-grid;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-book-form:hover {
+  background-position: 100% 50%;
+  box-shadow: 0 13px 28px rgba(1, 91, 163, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-book-form:hover .button-icon {
+  background: rgba(255, 255, 255, 0.24);
+  transform: translateX(3px);
+}
+
+.security-notice {
+  max-width: none;
+  margin: 16px 0 0;
+  border: 1px solid rgba(1, 91, 163, 0.12);
+  background: #e8f2fb;
+  color: #01477f;
+  box-shadow: none;
+}
+
+.security-notice i {
+  color: #015ba3;
+}
+
+@media (max-width: 991.98px) {
+  .booking-card {
+    position: static;
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .booking-card {
+    padding: 16px;
+    border-radius: 22px;
+  }
+
+  .booking-header.lux-header {
+    margin-bottom: 18px;
+    padding: 18px 14px;
+    border-radius: 17px;
+  }
+
+  .booking-form {
+    padding: 18px 14px;
+    border-radius: 17px;
+  }
+
+  .booking-form .form-group {
+    margin-bottom: 16px !important;
+  }
+
+  .booking-form .two-cols {
+    gap: 10px;
+  }
+
+  .booking-form .two-cols .form-label {
+    gap: 6px;
+    font-size: 13px;
+  }
+
+  .booking-form .two-cols .form-label i {
+    width: 27px;
+    height: 27px;
+    flex-basis: 27px;
+    font-size: 12px;
+  }
+
+  .booking-form .form-control {
+    min-height: 46px;
+    padding: 10px 12px;
+    font-size: 16px;
+  }
+
+  .btn-book-form {
+    min-height: 54px;
+    font-size: 15px;
+  }
+
+  .security-notice {
+    max-width: none;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 359.98px) {
+  .booking-form .two-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

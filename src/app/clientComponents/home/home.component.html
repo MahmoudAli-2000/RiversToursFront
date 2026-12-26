@@ -504,5 +504,51 @@ swiper-slide:not(.swiper-slide-active) {
   </div>
 </section>
 
+  <section class="home-reviews" [attr.aria-label]="'HOME_REVIEWS_TITLE' | t">
+    <div class="home-reviews__inner">
+      <header class="home-reviews__header">
+        <span class="home-reviews__eyebrow">{{ 'HOME_REVIEWS_SUBTITLE' | t }}</span>
+        <h2>{{ 'HOME_REVIEWS_TITLE' | t }}</h2>
+      </header>
+
+      <div class="home-review-card" aria-live="polite" aria-atomic="true">
+        @for (review of homeReviews; track review.quoteKey; let index = $index) {
+          @if (activeReviewIndex === index) {
+            <article class="home-review-card__content">
+              <div class="home-review-card__avatar">
+                <img [src]="review.image" [alt]="'HOME_REVIEW_AVATAR_ALT' | t" loading="lazy">
+              </div>
+
+              <div class="home-review-card__copy">
+                <div class="home-review-card__stars" role="img" [attr.aria-label]="'HOME_REVIEWS_STARS' | t">
+                  @for (star of [1, 2, 3, 4, 5]; track star) {
+                    <i class="fas fa-star" aria-hidden="true"></i>
+                  }
+                </div>
+                <p class="home-review-card__quote">“{{ review.quoteKey | t }}”</p>
+                <span class="home-review-card__context">{{ review.contextKey | t }}</span>
+              </div>
+
+              <i class="fas fa-quote-right home-review-card__mark" aria-hidden="true"></i>
+            </article>
+          }
+        }
+      </div>
+
+      <div class="home-reviews__pagination" [attr.aria-label]="'HOME_REVIEW_SELECT' | t">
+        @for (review of homeReviews; track review.quoteKey; let index = $index) {
+          <button
+            type="button"
+            class="home-reviews__dot"
+            [class.is-active]="activeReviewIndex === index"
+            [attr.aria-label]="('HOME_REVIEW_SELECT' | t) + ' ' + (index + 1)"
+            [attr.aria-current]="activeReviewIndex === index ? 'true' : null"
+            (click)="showReview(index)">
+          </button>
+        }
+      </div>
+    </div>
+  </section>
+
 </div>
   
